@@ -19,7 +19,7 @@ const PROJECTS: Project[] = [
     year: "2025",
     blurb: "bloom-filter url threat screening. 3m urls in 5.14mb, 0.1% fpr, 145k q/s.",
     links: [
-      { label: "github", href: "https://github.com/dhruv-0512/dvara" },
+      { label: "github", href: "https://github.com/dhruv348/dvara" },
       { label: "live", href: "http://13.61.0.125:8000/" },
       { label: "pypi", href: "https://pypi.org/project/dvara/" },
     ],
@@ -29,7 +29,7 @@ const PROJECTS: Project[] = [
     year: "2025",
     blurb: "english → sql over your data. rag-grounded gemini 2.5, kafka, per-user schemas.",
     links: [
-      { label: "github", href: "https://github.com/dhruv-0512/QueryMind" },
+      { label: "github", href: "https://github.com/dhruv348/QueryMind" },
       { label: "demo", href: "https://query-mind-brown.vercel.app/" },
     ],
   },
