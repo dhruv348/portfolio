@@ -19,7 +19,7 @@ const PROJECTS: Project[] = [
     year: "2025",
     blurb: "bloom-filter url threat screening. 3m urls in 5.14mb, 0.1% fpr, 145k q/s.",
     links: [
-      { label: "github", href: "https://github.com/dhruv348/dvara" },
+      { label: "github", href: "https://github.com/dhruv-0512/dvara" },
       { label: "live", href: "http://13.61.0.125:8000/" },
       { label: "pypi", href: "https://pypi.org/project/dvara/" },
     ],
@@ -29,7 +29,7 @@ const PROJECTS: Project[] = [
     year: "2025",
     blurb: "english → sql over your data. rag-grounded gemini 2.5, kafka, per-user schemas.",
     links: [
-      { label: "github", href: "https://github.com/dhruv348/QueryMind" },
+      { label: "github", href: "https://github.com/dhruv-0512/QueryMind" },
       { label: "demo", href: "https://query-mind-brown.vercel.app/" },
     ],
   },
@@ -37,26 +37,26 @@ const PROJECTS: Project[] = [
     name: "fluxgate",
     year: "2025",
     blurb: "distributed rate limiting. 4 algorithms, atomic redis lua. 4k rps @ 12ms p50.",
-    links: [{ label: "github", href: "https://github.com/dhruv348/fluxgate" }],
+    links: [{ label: "github", href: "https://github.com/dhruv-0512/fluxgate" }],
   },
   {
     name: "lostping",
     year: "2025",
     blurb: "ais vessel anomaly detection. 7.3m pings, 4,621 ships, ~3 min. spoofing flagged.",
-    links: [{ label: "github", href: "https://github.com/dhruv348/lostping" }],
+    links: [{ label: "github", href: "https://github.com/dhruv-0512/lostping" }],
   },
   {
     name: "sybilgat",
     year: "2024",
     blurb: "graph attention net for social bot detection. 97.12% acc, attention p < 1e-5.",
-    links: [{ label: "github", href: "https://github.com/dhruv348/SybilGAT" }],
+    links: [{ label: "github", href: "https://github.com/dhruv-0512/SybilGAT" }],
   },
   {
     name: "exoplanet retrieval",
     year: "2024",
     blurb: "ml retrieval of 5 gas abundances from jwst spectra. under review @ springer nature.",
     links: [
-      { label: "github", href: "https://github.com/dhruv348/Exoplanet-Atmospheric-Retrieval" },
+      { label: "github", href: "https://github.com/dhruv-0512/Exoplanet-Atmospheric-Retrieval" },
       { label: "paper", href: "/paper.pdf" },
     ],
   },
@@ -64,13 +64,13 @@ const PROJECTS: Project[] = [
     name: "amcnetv5",
     year: "2024",
     blurb: "1d cnn + cbam for radio modulation. 11 types, 93.06% high-snr, 1.26m params.",
-    links: [{ label: "github", href: "https://github.com/dhruv348/AMC-Automatic-Modulation-Classification-" }],
+    links: [{ label: "github", href: "https://github.com/dhruv-0512/AMC-Automatic-Modulation-Classification-" }],
   },
   {
     name: "rag-doc-qa",
     year: "2024",
     blurb: "offline pdf qa. local llms via ollama, chromadb, fully private.",
-    links: [{ label: "github", href: "https://github.com/dhruv348/rag-doc-qa" }],
+    links: [{ label: "github", href: "https://github.com/dhruv-0512/rag-doc-qa" }],
   },
   {
     name: "real-time ids",
@@ -83,7 +83,7 @@ const PROJECTS: Project[] = [
     year: "2024",
     blurb: "terminal clipboard manager. text + image, fuzzy search, sqlite.",
     links: [
-      { label: "github", href: "https://github.com/dhruv348/jot" },
+      { label: "github", href: "https://github.com/dhruv-0512/jot" },
       { label: "pypi", href: "https://pypi.org/project/jot-history/" },
     ],
   },
@@ -92,7 +92,7 @@ const PROJECTS: Project[] = [
     year: "2024",
     blurb: "passive powershell companion. witty one-liners while commands run.",
     links: [
-      { label: "github", href: "https://github.com/dhruv348/waitpal" },
+      { label: "github", href: "https://github.com/dhruv-0512/waitpal" },
       { label: "pypi", href: "https://pypi.org/project/waitpal/" },
     ],
   },
@@ -119,7 +119,7 @@ const NAV = [
 
 const TOP_LINKS: Link[] = [
   { label: "email", href: "mailto:dhruvh0530@gmail.com" },
-  { label: "github", href: "https://github.com/dhruv348" },
+  { label: "github", href: "https://github.com/dhruv-0512" },
   { label: "linkedin", href: "https://www.linkedin.com/in/dhruv-trivedi-3005d/" },
   { label: "résumé", href: "/dhruv.pdf" },
 ];
@@ -262,7 +262,7 @@ export default function Home() {
                   <a href="mailto:dhruvh0530@gmail.com" className="link-u hover:text-neutral-900 transition-colors">dhruvh0530@gmail.com</a>
                 </div>
                 <div>
-                  <a href="https://github.com/dhruv348" target="_blank" rel="noopener noreferrer" className="link-u hover:text-neutral-900 transition-colors">github.com/dhruv348</a>
+                  <a href="https://github.com/dhruv-0512" target="_blank" rel="noopener noreferrer" className="link-u hover:text-neutral-900 transition-colors">github.com/dhruv-0512</a>
                 </div>
                 <div>
                   <a href="https://www.linkedin.com/in/dhruv-trivedi-3005d/" target="_blank" rel="noopener noreferrer" className="link-u hover:text-neutral-900 transition-colors">linkedin.com/in/dhruv-trivedi-3005d</a>
